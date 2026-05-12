@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head><meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>techlab - О нас</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="preloader-active">
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <div class="preloader__ring" aria-hidden="true"></div>
+      <span class="preloader__logo">techlab</span>
+      <span class="preloader__hint">загрузка…</span>
+    </div>
+  </div>
+  <div class="progress" id="progress"></div><div class="site-bg" id="interactiveBg"></div>
+  <header class="topbar"><div class="container topbar__inner">
+    <div class="left-icons">
+    <button class="icon-btn" id="burger">☰</button>
+    <button class="icon-btn" id="searchToggle">⌕</button>
+  </div>
+  <a class="logo" href="index.html">techlab</a>
+  <div class="right-icons">
+    <a class="icon-btn" href="profile.html">
+      <img src="assets/profile-icon.png" alt="profile" />
+    </a>
+    <a class="icon-btn" href="cart.html">
+      <img src="assets/cart-icon.png" alt="cart" />
+    </a>
+  </div>
+</div>
+<div class="container search-box" id="searchBox"><div class="search-row">
+  <input id="searchInput" type="text" placeholder="Поиск по товарам" />
+  <button id="searchBtn">Найти</button>
+  <span class="promo-chip" id="promoCode">
+  </span></div><div id="searchResults">
+  </div>
+</div>
+<div class="container mobile-panel" id="mobilePanel">
+  <a href="index.html">Главная</a>
+  <a href="about.html">О нас</a>
+  <a href="catalog.html">Каталог</a>
+  <a href="cart.html">Корзина</a>
+  <a href="profile.html">Профиль</a>
+</div>
+</header>
+  <main class="container">
+    <a class="back-link" href="index.html">
+      <span class="back-link__circle">←</span></a>
+    <h1 class="page-title">О нас</h1>
+    <div class="two-col reveal">
+      <div>
+        <p><b>techlab</b> - это команда энтузиастов, которые делают технологии доступными для каждого.</p>
+        <p>Мы тщательно отбираем лучшие гаджеты, чтобы вы получали качество, инновации и удовольствие от использования.</p>
+        <h3>Наша миссия</h3>
+        <p>Мы стремимся сделать современные технологии понятными и доступными, предлагая только оригинальные устройства с гарантией качества и отличным сервисом.</p>
+      </div>
+      <img class="hero-big" loading="lazy" src="assets/about-photo.png" alt="">
+    </div>
+    <div class="grid-4 stats reveal">
+      <div>
+        <h2>5+ лет</h2>
+        <div class="meta">на рынке технологий</div>
+      </div>
+      <div>
+        <h2>10 000+</h2>
+        <div class="meta">довольных клиентов</div>
+      </div>
+      <div>
+        <h2>100%</h2>
+        <div class="meta">оригинальная продукция</div>
+      </div>
+      <div>
+        <h2>24/7</h2>
+        <div class="meta">поддержка клиентов</div>
+      </div>
+    </div>
+    <h2 class="why-title">Почему выбирают нас?</h2>
+    <div class="why-block reveal">
+      <div class="why-item">
+        <h4>⚙</h4>
+        <b>Проверенное качество</b>
+        <div class="meta">Только оригинальные товары с гарантией</div>
+      </div>
+      <div class="why-item">
+        <h4>💳</h4>
+        <b>Удобная оплата</b>
+        <div class="meta">Разные способы оплаты для вашего удобства</div>
+      </div>
+      <div class="why-item">
+        <h4>🚚</h4>
+        <b>Быстрая доставка</b>
+        <div class="meta">Доставляем заказы по всей России</div>
+      </div>
+      <div class="why-item">
+        <h4>↻</h4>
+        <b>Легкий возврат</b>
+        <div class="meta">Быстрый возврат в течение 14 дней</div>
+      </div>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="container footer-wrap">
+      <div class="footer-logo">techlab</div>
+      <div class="footer-sub">Техника, которой доверяют</div>
+      <div class="footer-label">E-mail</div>
+      <div class="mailbox">
+        <div class="mailbox-value">information.techlab56@gmail.com</div>
+      </div>
+      <div class="footer-cols">
+        <div><h5>Information</h5>
+          <p>ул. Восточная, д.47</p>
+          <p>+7 (987) 123-98-65</p>
+        </div>
+        <div>
+           <a href="index.html">Главная</a><br/>
+          <a href="about.html">О нас</a><br/>
+          <a href="catalog.html">Каталог</a><br />
+          <a href="cart.html">Корзина</a><br />
+          <a href="profile.html">Профиль</a>
+        </div>
+        <div>
+          <h5>Contact us</h5>
+          <img src="assets/VK com.png" alt="">
+          <img src="assets/At sign.png" alt="">
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="store.js">
+  </script><script src="app.js">
+  </script>
+</body></html>

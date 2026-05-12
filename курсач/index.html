@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>techlab - Главная</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page-home preloader-active">
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <div class="preloader__ring" aria-hidden="true"></div>
+      <span class="preloader__logo">techlab</span>
+      <span class="preloader__hint">загрузка…</span>
+    </div>
+  </div>
+  <div class="progress" id="progress"></div>
+  <div class="site-bg" id="interactiveBg"></div>
+  <header class="topbar topbar--home">
+    <div class="container topbar__inner">
+      <div class="left-icons">
+        <button class="icon-btn" id="burger">☰</button>
+        <button class="icon-btn" id="searchToggle">⌕</button>
+      </div>
+      <a class="logo" href="index.html">techlab</a>
+      <div class="right-icons">
+        <a class="icon-btn" href="profile.html">
+        <img src="assets/profile-icon.png" alt="profile" />
+      </a>
+      <a class="icon-btn" href="cart.html">
+        <img src="assets/cart-icon.png" alt="cart" />
+      </a>
+    </div>
+    </div>
+    <div class="container search-box" id="searchBox">
+      <div class="search-row">
+        <input id="searchInput" type="text" placeholder="Поиск по товарам" />
+        <button id="searchBtn">Найти</button>
+        <span class="promo-chip" id="promoCode">
+        </span>
+      </div>
+      <div id="searchResults">
+        </div>
+      </div>
+    <div class="container mobile-panel" id="mobilePanel">
+      <a href="index.html">Главная</a>
+      <a href="about.html">О нас</a>
+      <a href="catalog.html">Каталог</a>
+      <a href="cart.html">Корзина</a>
+      <a href="profile.html">Профиль</a>
+    </div>
+  </header>
+
+  <section class="hero-full" aria-label="Главный баннер">
+    <div class="video-wrap video-wrap--fullscreen">
+      <video autoplay loop muted playsinline preload="metadata" poster="https://images.unsplash.com/photo-1517336714739-489689fd1ca8?auto=format&fit=crop&w=1200&q=80">
+        <source src="assets/video.mp4" type="video/mp4" />
+      </video>
+      <div class="video-badge">
+        <span class="brand">TECHLAB</span>
+        <span class="tagline">техника, которой доверяют</span>
+      </div>
+    </div>
+    <button type="button" class="scroll-hint" id="scrollPastHero" aria-label="Прокрутить к каталогу">
+      <span class="scroll-hint__text">листайте вниз</span>
+      <span class="scroll-hint__chev" aria-hidden="true"></span>
+    </button>
+  </section>
+
+  <main class="container home-main" id="homeContent">
+    <h2 class="section-title reveal">Чаще выбирают</h2>
+    <div class="grid-4">
+      <article class="product-card reveal" data-product="iPhone 17 Pro Max">
+        <img loading="lazy" src="assets/image 2.png" alt="">
+        <div class="product-name">iPhone 17</div>
+        <div class="meta">2 года гарантии<br />Бесплатно</div>
+        <div class="price">64 990 р.</div></article>
+      <article class="product-card reveal" data-product="iPhone 17 Pro Max">
+        <img loading="lazy" src="assets/image 3.png" alt="">
+        <div class="product-name">iPhone 16 Pro Max</div>
+        <div class="meta">2 года гарантии<br />Бесплатно</div>
+        <div class="price">96 990 р.</div>
+      </article>
+      <article class="product-card reveal" data-product="iPhone 17 Pro Max">
+        <img loading="lazy" src="assets/image 4.png" alt="">
+        <div class="product-name">iPhone 16</div>
+        <div class="meta">2 года гарантии<br />Бесплатно</div>
+        <div class="price">56 990 р.</div>
+      </article>
+      <article class="product-card reveal" data-product="iPhone 17 Pro Max">
+        <img loading="lazy" src="assets/image 5.png" alt="">
+        <div class="product-name">iPhone 17 Pro Max</div>
+        <div class="meta">2 года гарантии<br />Бесплатно</div>
+        <div class="price">109 990 р.</div>
+      </article>
+    </div>
+
+    <h2 class="section-title reveal">Выгодные предложения</h2>
+    <div class="grid-4">
+      <article class="product-card reveal" data-product="iPad A16">
+        <img loading="lazy" src="assets/image 6.png" alt="">
+        <div class="product-name">iPad A16</div>
+        <div class="meta">36 999р.<br />Объем памяти 256GB</div>
+      </article>
+      <article class="product-card reveal" data-product="iPhone 15">
+        <img loading="lazy" src="assets/image 7.png" alt="">
+        <div class="product-name">iPhone 15</div>
+        <div class="meta">59 999р.<br />Объем памяти 512GB</div>
+      </article>
+      <article class="product-card reveal" data-product="Apple Watch SE 2">
+        <img loading="lazy" src="assets/image 8.png" alt="">
+        <div class="product-name">Apple Watch SE 2</div>
+        <div class="meta">16 999р.<br />Размер 44mm</div>
+      </article>
+      <article class="product-card reveal" data-product="MacBook Air M1 1RFB">
+        <img loading="lazy" src="assets/image 9.png" alt="">
+        <div class="product-name">MacBook Air M1 1RFB</div>
+        <div class="meta">44 999р.<br />Объем памяти 8/256GB</div>
+      </article>
+    </div>
+
+    <section class="promo-generator reveal">
+      <h3>Промокод на скидку</h3>
+      <p>Нажми кнопку и получи новый персональный промокод.</p>
+      <div class="promo-actions">
+        <button id="generatePromoBtn" type="button">Сгенерировать промокод</button>
+        <button type="button" id="copyPromoBtn" class="btn btn--ghost">Копировать</button>
+      </div>
+      <div class="promo-output" id="promoOutput"></div>
+    </section>
+
+    <section class="lazy-feed reveal" id="lazyFeedSection" aria-label="Подборка советов">
+      <div id="lazyFeedMount" class="lazy-feed__mount">
+        <p class="lazy-feed__hint">Прокрутите страницу — блок подгрузится, когда окажется у края экрана.</p>
+      </div>
+    </section>
+
+    <section class="three-strip reveal" aria-label="Сцена Three.js">
+      <div id="threeHost" class="three-host"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-wrap">
+      <div class="footer-logo">techlab</div>
+      <div class="footer-sub">Техника, которой доверяют</div>
+      <div class="footer-label">E-mail</div>
+      <div class="mailbox">
+        <div class="mailbox-value">information.techlab56@gmail.com</div>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <h5>Information</h5>
+          <p>ул. Восточная, д.47</p>
+          <p>+7 (987) 123-98-65</p>
+        </div>
+        <div>
+           <a href="index.html">Главная</a><br/>
+          <a href="about.html">О нас</a>
+          <br /><a href="catalog.html">Каталог</a><br />
+          <a href="cart.html">Корзина</a><br />
+          <a href="profile.html">Профиль</a>
+        </div>
+        <div>
+          <h5>Contact us</h5>
+          <img src="assets/VK com.png" alt="">
+          <img src="assets/At sign.png" alt="">
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="store.js"></script>
+  <script src="app.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="three-scene.js"></script>
+</body>
+</html>

@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head><meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>techlab - Каталог</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="preloader-active">
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <div class="preloader__ring" aria-hidden="true"></div>
+      <span class="preloader__logo">techlab</span>
+      <span class="preloader__hint">загрузка…</span>
+    </div>
+  </div>
+  <div class="progress" id="progress">
+  </div>
+  <div class="site-bg" id="interactiveBg">
+  </div>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <div class="left-icons">
+        <button class="icon-btn" id="burger">☰</button>
+        <button class="icon-btn" id="searchToggle">⌕</button>
+      </div>
+      <a class="logo" href="index.html">techlab</a>
+      <div class="right-icons">
+        <a class="icon-btn" href="profile.html">
+          <img src="assets/profile-icon.png" alt="profile" />
+        </a>
+        <a class="icon-btn" href="cart.html">
+          <img src="assets/cart-icon.png" alt="cart" />
+        </a>
+      </div>
+    </div>
+    <div class="container search-box" id="searchBox">
+      <div class="search-row">
+        <input id="searchInput" type="text" placeholder="Поиск по товарам" />
+        <button id="searchBtn">Найти</button>
+        <span class="promo-chip" id="promoCode">
+        </span>
+      </div>
+      <div id="searchResults">
+      </div>
+    </div>
+    <div class="container mobile-panel" id="mobilePanel">
+        <a href="index.html">Главная</a>
+        <a href="about.html">О нас</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="cart.html">Корзина</a>
+        <a href="profile.html">Профиль</a>
+      </div>
+    </header>
+  <main class="container">
+    <a class="back-link" href="index.html">
+      <span class="back-link__circle">←</span></a>
+      <h1 class="page-title">Каталог</h1>
+    <section class="catalog-group">
+      <h2>iPhone</h2>
+      <div class="catalog-cards">
+      <article data-id="iphone17promax" data-product="iPhone 17 Pro Max" data-price="108900" data-image="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-16-pro-max-1.jpg" data-default-color="Черный">
+        <img loading="lazy" src="assets/image 20.png" alt="">
+        <div class="small-name">iPhone 17 Pro Max</div>
+        <div class="meta">108 900</div>
+        <div class="color-dots">
+          <span class="dot selected" data-color="Черный" style="background:#333"></span>
+          <span class="dot" data-color="Оранжевый" style="background:#d28b52"></span>
+          <span class="dot" data-color="Серый" style="background:#999"></span>
+          <span class="dot" data-color="Светлый" style="background:#d8d8d8">
+          </span>
+        </div>
+        <button class="to-cart">В корзину</button>
+      </article>
+      <article data-id="iphone17" data-product="iPhone 17" data-price="64900" data-image="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-15-1.jpg" data-default-color="Фиолетовый">
+        <img loading="lazy" src="assets/image 21.png" alt="">
+        <div class="small-name">iPhone 17</div>
+        <div class="meta">64 900</div>
+        <div class="color-dots">
+          <span class="dot selected" data-color="Фиолетовый" style="background:#a79ccc">
+          </span>
+          <span class="dot" data-color="Голубой" style="background:#9fbddd">
+          </span>
+          <span class="dot" data-color="Зеленый" style="background:#a9c995">
+          </span>
+          <span class="dot" data-color="Серый" style="background:#b8b8b8">
+          </span>
+        </div>
+        <button class="to-cart">В корзину</button>
+      </article>
+    <article data-id="iphone16pro" data-product="iPhone 16 Pro Max" data-price="96900" data-image="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-16-pro-1.jpg" data-default-color="Черный">
+  <img loading="lazy" src="assets/image 22.png" alt="">
+  <div class="small-name">iPhone 16 Pro Max</div>
+  <div class="meta">96 900</div>
+  <div class="color-dots">
+    <span class="dot selected" data-color="Черный" style="background:#3a3a3a"></span>
+    <span class="dot" data-color="Золотой" style="background:#cfae82"></span>
+    <span class="dot" data-color="Серый" style="background:#8b8b8b"></span>
+    <span class="dot" data-color="Светлый" style="background:#d7d7d7"></span>
+  </div>
+  <button class="to-cart">В корзину</button>
+</article>
+<article data-id="iphone16" data-product="iPhone 16" data-price="56990" data-image="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-16-1.jpg" data-default-color="Черный">
+  <img loading="lazy" src="assets/image 23.png" alt="">
+  <div class="small-name">iPhone 16</div>
+  <div class="meta">56 990</div>
+  <div class="color-dots">
+    <span class="dot selected" data-color="Черный" style="background:#474747"></span>
+    <span class="dot" data-color="Розовый" style="background:#eba4c1"></span>
+    <span class="dot" data-color="Синий" style="background:#75a6db"></span>
+    <span class="dot" data-color="Зеленый" style="background:#9dc58e"></span>
+  </div>
+  <button class="to-cart">В корзину</button>
+</article>
+</div>
+</section>
+<section class="catalog-group">
+  <h2>Mac</h2>
+  <div class="catalog-cards">
+  <article data-id="macneo" data-product="MacBook Neo" data-price="68000" data-image="https://fdn2.gsmarena.com/vv/pics/apple/apple-macbook-air-13-2022-1.jpg" data-default-color="Золото">
+    <img loading="lazy" src="assets/image 17.png" alt="">
+    <div class="small-name">MacBook Neo</div>
+    <div class="meta">68 000</div>
+    <div class="color-dots">
+      <span class="dot selected" data-color="Золото" style="background:#e5ce84"></span>
+      <span class="dot" data-color="Розовый" style="background:#e8b8b8"></span>
+      <span class="dot" data-color="Серый" style="background:#b8b8b8"></span>
+      <span class="dot" data-color="Белый" style="background:#e8e8e8"></span>
+    </div>
+    <button class="to-cart">В корзину</button>
+  </article>
+  <article data-id="macairm5" data-product="MacBook Air M5" data-price="98500" data-image="https://fdn2.gsmarena.com/vv/pics/apple/apple-macbook-air-13-2024-1.jpg" data-default-color="Синий">
+    <img loading="lazy" src="assets/image 18.png" alt="">
+    <div class="small-name">MacBook Air M5</div>
+    <div class="meta">98 500</div>
+    <div class="color-dots">
+      <span class="dot selected" data-color="Золото" style="background:#e9d191"></span>
+      <span class="dot" data-color="Черный" style="background:#1d1d1d"></span>
+      <span class="dot" data-color="Серебристый" style="background:#d4d4d4"></span>
+      <span class="dot" data-color="Синий" style="background:#9cb0ca"></span>
+    </div>
+    <button class="to-cart">В корзину</button>
+  </article>
+  <article data-id="macpro14" data-product="MacBook Pro 14-inch" data-price="130000" data-image="https://fdn2.gsmarena.com/vv/pics/apple/apple-macbook-pro-14-2023-1.jpg" data-default-color="Черный">
+    <img loading="lazy" src="assets/image 19.png" alt="">
+    <div class="small-name">MacBook Pro 14-inch</div>
+    <div class="meta">130 000</div>
+    <div class="color-dots">
+      <span class="dot selected" data-color="Черный" style="background:#2d2d2d"></span>
+      <span class="dot" data-color="Серый" style="background:#9a9a9a"></span>
+    </div>
+    <button class="to-cart">В корзину</button>
+  </article>
+  <article data-id="macm1" data-product="MacBook Air M1 1RFB" data-price="44999" data-image="https://fdn2.gsmarena.com/vv/pics/apple/apple-macbook-air-13-2022-1.jpg" data-default-color="Розовый">
+    <img loading="lazy" src="assets/image 9.png" alt="">
+    <div class="small-name">MacBook Air M1 1RFB</div>
+    <div class="meta">44 999</div>
+    <div class="color-dots">
+      <span class="dot selected" data-color="Серый" style="background:#9b9b9b"></span>
+      <span class="dot" data-color="Розовый" style="background:#e6b2b2"></span>
+    </div>
+    <button class="to-cart">В корзину</button>
+  </article>
+</div>
+</section>
+<section class="catalog-group">
+  <h2>iPad</h2>
+  <div class="catalog-cards">
+  <article data-id="ipada16" data-product="iPad A16" data-price="29000" data-image="https://fdn2.gsmarena.com/vv/pics/apple/apple-ipad-2022-10th-gen-1.jpg" data-default-color="Синий">
+    <img loading="lazy" src="assets/image 24.png" alt="">
+    <div class="small-name">iPad A16</div>
+    <div class="meta">29 000</div>
+    <div class="color-dots">
+      <span class="dot selected" data-color="Желтый" style="background:#e7ce8f"></span>
+      <span class="dot" data-color="Розовый" style="background:#e6b0bc"></span>
+      <span class="dot" data-color="Синий" style="background:#9ab7df"></span>
+      <span class="dot" data-color="Светлый" style="background:#dfdfdf"></span>
+    </div>
+    <button class="to-cart">В корзину</button>
+  </article>
+  <article data-id="ipadairm3" data-product="iPad Air M3" data-price="47500" data-image="https://fdn2.gsmarena.com/vv/pics/apple/apple-ipad-pro-13-2024-1.jpg" data-default-color="Синий">
+    <img loading="lazy" src="assets/image 25.png" alt="">
+    <div class="small-name">iPad Air M3</div>
+    <div class="meta">47 500</div>
+    <div class="color-dots">
+      <span class="dot selected" data-color="Золото" style="background:#e9d191"></span>
+      <span class="dot" data-color="Голубой" style="background:#93b2d2"></span>
+      <span class="dot" data-color="Серый" style="background:#8b8b8b"></span>
+      <span class="dot" data-color="Лиловый" style="background:#b2a7ca"></span>
+    </div>
+    <button class="to-cart">В корзину</button>
+  </article>
+  <article data-id="ipadprom5" data-product="iPad Pro M5" data-price="80000" data-image="https://fdn2.gsmarena.com/vv/pics/apple/apple-ipad-pro-13-2024-1.jpg" data-default-color="Черный">
+    <img loading="lazy" src="assets/image 26.png" alt="">
+    <div class="small-name">iPad Pro M5</div>
+    <div class="meta">80 000</div>
+    <div class="color-dots">
+      <span class="dot selected" data-color="Черный" style="background:#3a3a3a"></span>
+      <span class="dot" data-color="Серый" style="background:#9c9c9c"></span>
+    </div>
+    <button class="to-cart">В корзину</button>
+  </article>
+  <article data-id="ipadprom4" data-product="iPad Pro M4" data-price="78900" data-image="https://fdn2.gsmarena.com/vv/pics/apple/apple-ipad-pro-13-2024-1.jpg" data-default-color="Черный">
+    <img loading="lazy" src="assets/image 27.png" alt="">
+    <div class="small-name">iPad Pro M4</div>
+    <div class="meta">78 900</div>
+    <div class="color-dots">
+      <span class="dot selected" data-color="Черный" style="background:#2f2f2f"></span>
+      <span class="dot" data-color="Серый" style="background:#8f8f8f"></span>
+    </div>
+    <button class="to-cart">В корзину</button>
+  </article>
+</div>
+</section>
+<section class="catalog-group">
+  <h2>Часы</h2>
+  <div class="catalog-cards">
+  <article data-id="watchultra3" data-product="Apple Watch Ultra 3" data-price="65000" data-image="https://fdn2.gsmarena.com/vv/pics/apple/apple-watch-ultra-2-2024-1.jpg" data-default-color="Черный">
+    <img loading="lazy" src="assets/image 28.png" alt="">
+    <div class="small-name">Apple Watch Ultra 3</div>
+    <div class="meta">65 000</div>
+    <div class="color-dots">
+      <span class="dot selected" data-color="Черный" style="background:#343434"></span>
+      <span class="dot" data-color="Серый" style="background:#8f8f8f"></span>
+    </div>
+    <button class="to-cart">В корзину</button>
+  </article>
+  <article data-id="watch11" data-product="Apple Watch Series 11" data-price="28000" data-image="https://fdn2.gsmarena.com/vv/pics/apple/apple-watch-series10-1.jpg" data-default-color="Черный">
+    <img loading="lazy" src="assets/image 29.png" alt="">
+    <div class="small-name">Apple Watch Series 11</div>
+    <div class="meta">28 000</div>
+    <div class="color-dots">
+      <span class="dot selected" data-color="Черный" style="background:#292929"></span>
+      <span class="dot" data-color="Синий" style="background:#86a6cf"></span>
+      <span class="dot" data-color="Серый" style="background:#9a9a9a"></span>
+      <span class="dot" data-color="Светлый" style="background:#dcdcdc"></span>
+    </div>
+    <button class="to-cart">В корзину</button>
+  </article>
+  <article data-id="watchultra2" data-product="Apple Watch Ultra 2" data-price="54900" data-image="https://fdn2.gsmarena.com/vv/pics/apple/apple-watch-ultra-2-2024-1.jpg" data-default-color="Желтый">
+    <img loading="lazy" src="assets/image 30.png" alt="">
+    <div class="small-name">Apple Watch Ultra 2</div>
+    <div class="meta">54 900</div>
+    <div class="color-dots">
+      <span class="dot selected" data-color="Желтый" style="background:#e7ce8f"></span>
+      <span class="dot" data-color="Черный" style="background:#313131"></span>
+      <span class="dot" data-color="Серый" style="background:#9a9a9a"></span>
+      <span class="dot" data-color="Светлый" style="background:#e2e2e2"></span>
+    </div>
+    <button class="to-cart">В корзину</button>
+  </article>
+  <article data-id="watchse" data-product="Apple Watch SE" data-price="20900" data-image="https://fdn2.gsmarena.com/vv/pics/apple/apple-watch-se-2022-1.jpg" data-default-color="Серый">
+    <img loading="lazy" src="assets/image 31.png" alt="">
+    <div class="small-name">Apple Watch SE</div>
+    <div class="meta">20 900</div>
+    <div class="color-dots">
+      <span class="dot selected" data-color="Серый" style="background:#8d8d8d"></span>
+      <span class="dot" data-color="Светлый" style="background:#dddddd"></span>
+    </div>
+    <button class="to-cart">В корзину</button>
+  </article>
+</div>
+</section>
+  </main>
+  <footer class="footer">
+    <div class="container footer-wrap">
+      <div class="footer-logo">techlab</div>
+      <div class="footer-sub">Техника, которой доверяют</div>
+      <div class="footer-label">E-mail</div>
+      <div class="mailbox">
+        <div class="mailbox-value">information.techlab56@gmail.com</div>
+      </div>
+      <div class="footer-cols"><div>
+        <h5>Information</h5>
+        <p>ул. Восточная, д.47</p>
+        <p>+7 (987) 123-98-65</p>
+      </div>
+      <div>
+           <a href="index.html">Главная</a><br/>
+        <a href="about.html">О нас</a><br />
+        <a href="catalog.html">Каталог</a><br />
+        <a href="cart.html">Корзина</a><br />
+        <a href="profile.html">Профиль</a>
+      </div>
+      <div>
+        <h5>Contact us</h5>
+        <img src="assets/VK com.png" alt="">
+          <img src="assets/At sign.png" alt="">
+      </div>
+    </div>
+  </div>
+</footer>
+  <script src="store.js">
+  </script>
+  <script src="app.js">
+  </script>
+</body>
+/html>
